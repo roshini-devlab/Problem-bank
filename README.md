@@ -295,3 +295,96 @@ npm run build
    - Filter users by role (`student`, `organization`, `mentor`, `admin`) or search by name.
    - Toggle account activation status (Deactivate / Activate).
    - Switch to the "Problem Statements" tab to moderate published challenges.
+
+
+
+# 🚀 Problem Bank
+### AI-Powered Student–Problem Matching Platform
+
+An intelligent platform that connects students with real-world problems and innovation challenges using AI-assisted skill matching.
+
+## 🎯 Project Overview
+
+Problem Bank helps students discover opportunities based on their skills, proficiency, and experience.
+
+The platform evaluates student profiles against problem requirements and generates match scores with explainable recommendations.
+
+## ✨ Key Features
+
+- 🔍 Problem discovery and search
+- 🤖 AI-assisted student–problem matching
+- 📊 Skill-gap analysis
+- 📌 Bookmarking and applications
+- 👥 Team formation and collaboration
+- 📋 Task management
+- 🔐 Secure authentication and role-based access
+- 📈 Dashboards and analytics
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend |
+| Vite | Development tooling |
+| Tailwind CSS | Styling |
+| Python | Backend programming |
+| FastAPI | REST API |
+| PostgreSQL | Database |
+| SQLAlchemy | ORM |
+| JWT | Authentication |
+| Alembic | Database migrations |
+
+## 🏗️ Architecture
+
+Frontend → FastAPI Backend → PostgreSQL Database
+
+## 🧪 Testing
+
+Includes 27 automated tests, all passing in the reported project test run.
+
+## 🎯 Objective
+
+To bridge the gap between student capabilities and real-world innovation opportunities through intelligent technology.
+
+## 👩‍💻 Developer
+
+**Roshini S**
+
+B.Tech Information Technology
+
+Aspiring Software Engineer
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+
+
+## ✨ Key Features
+
+- AI-assisted student–problem matching
+- Student skill analysis
+- Problem discovery and search
+- Bookmarking and applications
+- Team formation and collaboration
+- Task management
+- Role-based dashboards
+- Application tracking
+
+## 🧪 Testing
+
+The project includes 27 automated tests, all passing in the reported test run.
+
+---
+
+## 👩‍💻 Developer
+
+**Roshini S**
+
+B.Tech Information Technology
+
+Aspiring Software Engineer
+
+---
+
+⭐ Thank you for visiting Problem Bank!
